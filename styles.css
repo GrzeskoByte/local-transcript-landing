@@ -333,6 +333,7 @@ code { font-family: var(--font-mono); font-weight: 700; }
 .foot a { color: var(--paper); }
 .foot a:hover { color: var(--pink); }
 .foot .links { display: flex; flex-wrap: wrap; gap: 20px; }
+.foot .maker { margin-top: 18px; }
 .mark { color: var(--pink); font-weight: 800; }
 
 /* ---------- toast ---------- */
