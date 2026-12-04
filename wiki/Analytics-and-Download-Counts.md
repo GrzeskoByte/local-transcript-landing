@@ -4,7 +4,7 @@ The **desktop app has no telemetry**. The **website** uses two cookieless source
 
 ## Vercel Web Analytics and Speed Insights
 
-`index.html` loads `/_vercel/insights/script.js` and `/_vercel/speed-insights/script.js`. They only exist on Vercel deployments, after **Analytics** and **Speed Insights** are turned on in the Vercel project. Anywhere else they return a harmless 404.
+Every page loads `/_vercel/insights/script.js`; `index.html` also loads `/_vercel/speed-insights/script.js`. They only exist on Vercel deployments, after **Analytics** and **Speed Insights** are turned on in the Vercel project. Anywhere else they return a harmless 404.
 
 ### Download click events
 
