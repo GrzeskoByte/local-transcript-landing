@@ -328,6 +328,8 @@ code { font-family: var(--font-mono); font-weight: 700; }
 .final .wrap { display: flex; flex-direction: column; gap: 30px; }
 .final .mega { font-size: clamp(48px, 9vw, 140px); }
 .final .ctas span { font-weight: 700; font-size: 14px; }
+.final .badge { align-self: flex-start; line-height: 0; }
+.final .badge img { display: block; max-width: 100%; height: auto; }
 .foot { background: var(--ink); color: var(--paper); padding: 28px 0; font-size: 13px; }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
 .foot a { color: var(--paper); }
